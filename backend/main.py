@@ -105,6 +105,7 @@ async def log_and_rate_limit_middleware(request: Request, call_next):
         )
 
 # Include Router
+app.include_router(api_router, prefix="/api")
 app.include_router(api_router)
 
 # Root Endpoint
