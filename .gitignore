@@ -1,0 +1,36 @@
+# Node
+node_modules/
+node-bin/
+dist/
+.env*
+!.env.example
+.eslintcache
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv/
+.tox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*,cover
+.hypothesis/
+.pytest_cache/
+
+# Databases
+*.db-journal
+
+# OS/System
+.DS_Store
+Thumbs.db
+logs/
+*.log
