@@ -115,7 +115,7 @@ cd frontend
 npm install
 npm run dev
 ```
-* Dashboard Web App: [http://localhost:3000/](http://localhost:3000/)
+* Dashboard Web App: [http://localhost:3000/](https://dubai-offplan-resale-predictor.vercel.app)
 
 ### 3. Production Build
 Compile optimized static production bundles to the `dist` directory:
